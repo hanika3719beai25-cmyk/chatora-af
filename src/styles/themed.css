@@ -1,0 +1,62 @@
+/* Dark-theme overrides applied to pages wrapped in .themed (from original navbar.css) */
+/* Adjust body padding so navbar doesn't overlap content */
+
+
+/* ===== GLOBAL DARK THEME OVERRIDES ===== */
+.themed {
+  background: var(--dark) !important;
+  color: var(--text) !important;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.themed h1, .themed h2, .themed h3, .themed h4, .themed h5, .themed h6 {
+  font-family: 'Syne', sans-serif;
+}
+
+.themed header, .themed .hero, .themed .back {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border-bottom: 1px solid var(--border) !important;
+}
+
+.themed .card, .themed .feature-box, .themed .diet-plan {
+  background: var(--card-bg) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: none !important;
+  color: var(--text) !important;
+  transition: all 0.3s ease !important;
+}
+
+.themed .card:hover, .themed .feature-box:hover {
+  transform: translateY(-6px) !important;
+  border-color: rgba(255,81,47,0.4) !important;
+}
+
+.themed .card p, .themed .diet-plan li, .themed .feature-box, .themed .hero p, .themed .back a {
+  color: var(--muted) !important;
+}
+
+.themed .card h2, .themed .card h3, .themed .card h4, .themed .price {
+  color: var(--text) !important;
+}
+
+.themed button {
+  background: var(--grad) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 50px !important;
+  transition: transform 0.2s, box-shadow 0.2s !important;
+  cursor: pointer !important;
+}
+
+.themed button:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 20px rgba(255,81,47,0.3) !important;
+  opacity: 0.9 !important;
+}
+
+.themed .card-img {
+  background: transparent !important;
+}
+

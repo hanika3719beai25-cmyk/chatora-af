@@ -1,0 +1,129 @@
+
+  .menu-page {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+  }
+
+  .menu-page header {
+    background: #ff5722;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+
+  .menu-page header p { margin: 5px 0 0; font-size: 14px; }
+
+  .menu-page .back {
+    padding: 10px 20px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .menu-page .back a {
+    color: #ff5722;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .menu-page .hero {
+    background: #3b0a00;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+  }
+
+  .menu-page .hero h2 { font-size: 1.6rem; margin: 0 0 6px; }
+  .menu-page .hero p  { font-size: 13px; opacity: 0.8; margin: 4px 0; }
+
+  .menu-page .tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+    flex-wrap: wrap;
+  }
+
+  .menu-page .tab {
+    padding: 8px 20px;
+    border: 2px solid #ff5722;
+    border-radius: 20px;
+    background: white;
+    color: #ff5722;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .menu-page .tab.active { background: #ff5722; color: white; }
+
+  .menu-page .menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .menu-page .section { display: none; width: 100%; }
+  .menu-page .section.active { display: block; }
+
+  .menu-page .section h3 {
+    text-align: center;
+    color: #ff5722;
+    margin-bottom: 16px;
+    font-size: 1.1rem;
+  }
+
+  .menu-page .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .menu-page .card {
+    background: white;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.3s;
+  }
+
+  .menu-page .card:hover { transform: scale(1.05); }
+
+  .menu-page .card-img {
+    font-size: 3rem;
+    padding: 20px 0 10px;
+    background: #fff3ef;
+  }
+
+  .menu-page .card h4 { margin: 10px 0 4px; font-size: 0.95rem; }
+  .menu-page .card p  { color: #777; font-size: 13px; margin: 0 10px 8px; }
+
+  .menu-page .price {
+    color: #ff5722;
+    font-weight: bold;
+    font-size: 1rem;
+    margin: 4px 0 !important;
+  }
+
+  .menu-page button {
+    background: #ff5722;
+    color: white;
+    border: none;
+    padding: 9px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 80%;
+    font-size: 14px;
+  }
+
+  .menu-page button:hover { background: #e64a19; }
+
+.menu-page .size-note { font-size: 11px; color: #aaa; margin: 0 !important; }

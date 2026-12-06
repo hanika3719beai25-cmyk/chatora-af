@@ -1,0 +1,73 @@
+/* cart.css - Global Cart Styles */
+
+/* -----------------------------
+   Bottom Cart Bar (Global)
+----------------------------- */
+#cart-bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(22, 22, 22, 0.95);
+  backdrop-filter: blur(15px);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  transform: translateY(100%);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.5);
+  font-family: 'DM Sans', sans-serif;
+}
+
+#cart-bottom-bar.visible {
+  transform: translateY(0);
+}
+
+.cart-bar-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-bar-items {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 4px;
+}
+
+.cart-bar-total {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.cart-bar-actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.view-cart-btn {
+  background: linear-gradient(135deg, #ff512f, #f09819);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.2s;
+  text-decoration: none;
+}
+
+.view-cart-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+
+body.has-cart-bar {
+  padding-bottom: 80px;
+}

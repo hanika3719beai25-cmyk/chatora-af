@@ -1,0 +1,127 @@
+
+
+.login-page *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* Background with Overlay */
+
+.login-page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:
+linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+url("/images/man.jpg");
+background-size:cover;
+background-position:center;
+overflow:hidden;
+}
+
+/* Animated Gradient Glow Effect */
+
+.login-page::before{
+content:"";
+position:absolute;
+width:600px;
+height:600px;
+background: radial-gradient(circle, rgba(255,140,0,0.4), transparent 70%);
+top:-100px;
+left:-100px;
+animation:login-moveGlow 8s infinite alternate ease-in-out;
+}
+
+@keyframes login-moveGlow{
+from{transform:translate(0,0);}
+to{transform:translate(200px,200px);}
+}
+
+/* Glass Container */
+
+.login-page .container{
+position:relative;
+z-index:1;
+width:380px;
+padding:50px 40px;
+border-radius:25px;
+background: rgba(255,255,255,0.08);
+backdrop-filter: blur(15px);
+box-shadow:0 0 40px rgba(0,0,0,0.6);
+text-align:center;
+animation:login-float 5s ease-in-out infinite;
+}
+
+@keyframes login-float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+/* Stylish Animated Title */
+
+.login-page h1{
+font-size:40px;
+font-weight:800;
+background: linear-gradient(45deg, orange, red, yellow);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+margin-bottom:30px;
+animation: login-glowText 2s infinite alternate;
+}
+
+@keyframes login-glowText{
+from{text-shadow:0 0 10px orange;}
+to{text-shadow:0 0 25px red;}
+}
+
+/* Inputs */
+
+.login-page input{
+width:100%;
+padding:14px;
+margin:15px 0;
+border:none;
+border-radius:12px;
+outline:none;
+background:rgba(255,255,255,0.2);
+color:white;
+font-size:15px;
+transition:0.3s;
+}
+
+.login-page input::placeholder{
+color:#ddd;
+}
+
+.login-page input:focus{
+transform:scale(1.05);
+box-shadow:0 0 15px orange;
+}
+
+/* Animated Gradient Button */
+
+.login-page button{
+width:100%;
+padding:14px;
+margin-top:20px;
+border:none;
+border-radius:12px;
+font-size:16px;
+font-weight:600;
+color:white;
+cursor:pointer;
+background: linear-gradient(45deg, orange, red);
+background-size:200% 200%;
+transition:0.4s;
+}
+
+.login-page button:hover{
+background-position:right center;
+transform:scale(1.08);
+box-shadow:0 0 20px red;
+}
+
