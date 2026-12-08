@@ -39,7 +39,10 @@ export default function Restaurants() {
   }, [debouncedText]);
   // ...and a search made from the navbar updates the box.
   useEffect(() => setText(query), [query]);
-
+/**
+ * Filters restaurants using the search query and selected cuisine.
+ * Sorts the filtered restaurant list according to the selected option.
+ */
   const list = useMemo(() => {
     const filtered = restaurants.filter((r) => matchesQuery(r, query) && (cuisine === 'all' || r.cuisine === cuisine));
     return sortRestaurants(filtered, sort);
